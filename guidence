@@ -1,0 +1,28 @@
+## 🚀 How to Open Snowman Launcher
+
+### 1. Download
+- Open the repository's **Releases** page.
+- Download the latest Snowman Launcher release.
+- Extract the downloaded ZIP file if necessary.
+
+### 2. Install Dependencies
+- Make sure you have **Java 21 (64-bit)** installed.
+- If using the source version, make sure Node.js is installed.
+
+### 3. Start Snowman Launcher
+- Open the extracted Snowman Launcher folder.
+- Run `START-SNOWMAN.bat`.
+- Wait for the launcher window to appear.
+
+### 4. Import Minecraft
+- Open the instance chooser.
+- Import your Minecraft Java 1.21.4 instance.
+- It should appear as **WINTER**.
+
+### 5. Play!
+- Select your WINTER instance.
+- Choose Vanilla or Fabric.
+- Click **Launch** and enjoy!
+
+### ⚠️ Important
+Only Minecraft Java 1.21.4 is supported. The source version currently uses `START-SNOWMAN.bat` to open the launcher. `BUILD-SNOWMAN.bat` is for packaging, not normal startup.
